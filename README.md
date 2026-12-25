@@ -6,7 +6,7 @@ I'm a Computer Engineering student interested in building secure, reliable, and 
 
 My current focus is **Application Security and Backend Development**, with an emphasis on understanding how applications work, identifying security weaknesses, and implementing security controls throughout the development process.
 
-- 🎓 Studying Computer Engineering at Khwopa Engineering College, Nepal.
+- 🎓 Studying Computer Engineering at Khwopa College of Engineering , Bhaktapur.
 - 🔐 Currently focusing on Application Security.
 - 🐍 Building backend applications using Python and FastAPI.
 - 🌐 Learning secure REST API design, authentication, and authorization.
