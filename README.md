@@ -77,7 +77,7 @@ A file compression project based on the Huffman Coding algorithm, exploring loss
 - Apply trees and greedy algorithms to a practical problem.
 - Explore memory management and efficient data processing in C.
 
-**Repository:** [Huffman File Compressor](YOUR_HUFFMAN_REPOSITORY_URL)
+**Repository:** [Huffman File Compressor](https://github.com/ShresthaRajwol/File_compressor.git)
 
 ---
 
@@ -99,7 +99,7 @@ A password management project developed to explore password storage, data handli
 - Exploring encryption and secure data handling.
 - Learning why password storage requires appropriate cryptographic protection.
 
-**Repository:** [C Password Manager](YOUR_PASSWORD_MANAGER_REPOSITORY_URL)
+**Repository:** [C Password Manager](https://github.com/ShresthaRajwol/Password-Manager.git)
 
 ---
 
